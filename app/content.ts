@@ -13,7 +13,7 @@ export const services = [
 export const faqs = [
  {q:'What kind of care does Astonishing Touch provide?',a:'We provide in-home support with respite care, companionship, personal care, hygiene assistance, meal planning and preparation, light housekeeping, laundry, medication reminders and errands. Your care plan can be tailored to your needs.'},
  {q:'Can we create a care plan around my family’s needs?',a:'Yes. We offer personalized care plans. Tell our team about the routines and everyday support that matter to your family so we can discuss the right services.'},
- {q:'Where is your office?',a:'Our office is at 10880 Baur Blvd., Suite 103, Creve Coeur, MO 63132. Contact us to confirm care availability at your home address.'},
+ {q:'Where is your office?',a:'Our office is at 10880 Baur Blvd., Suite 103, Creve Coeur, MO 63132. We serve families across the St. Louis Metro area. Contact us to confirm care availability at your home address.'},
  {q:'How do I get started, and what does care cost?',a:'Call (314) 479-5673 or send a care inquiry. Our team can discuss your needs, service availability and pricing. A website inquiry is not a confirmed care appointment.'},
  {q:'When can I reach the office?',a:'Office hours are Monday through Friday, 9:00 a.m. to 5:00 p.m. The office is closed Saturday and Sunday. The published after-hours number is (314) 276-4607.'}
 ];
